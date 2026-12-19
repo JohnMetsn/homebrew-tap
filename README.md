@@ -4,8 +4,12 @@ Homebrew cask for [Lumnio Mirror](https://lumnio.com/getmirror): see and control
 Android phones and tablets live on your Mac.
 
 ```bash
-brew install --cask johnmetsn/tap/lumnio-mirror
+brew tap johnmetsn/tap
+brew trust johnmetsn/tap
+brew install --cask lumnio-mirror
 ```
+
+Homebrew asks you to trust taps outside its own catalog once (`brew trust`).
 
 Requires macOS 14 or later on Apple silicon. The app updates itself.
 Made by Lumnio Inc.
