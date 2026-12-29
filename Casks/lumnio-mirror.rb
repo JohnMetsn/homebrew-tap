@@ -1,6 +1,6 @@
 cask "lumnio-mirror" do
-  version "3.0.3"
-  sha256 "a7148de3803bb34c6270efe83f1d2882c628c9817d5963ef1d96152b0ae5cf06"
+  version "3.1.0"
+  sha256 "fb1d5bd55292508c19258cc803bba145b5a13ce1108d9727c7fc7479f6df5ef6"
 
   url "https://mirror-api.lumnio.com/dl/mac/Lumnio-Mirror-#{version}.dmg"
   name "Lumnio Mirror"
